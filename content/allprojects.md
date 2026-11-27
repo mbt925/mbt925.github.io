@@ -33,6 +33,9 @@ A collection of Persian-art watch faces with the Persian date for Wear OS smartw
 ### ![game watch faces icon](/images/projects/game_watch_faces/icon.png) [Game Watch Faces](/projects/game_watch_faces)
 Retro pixel-art game watch faces, from Pong to Tetris, for Wear OS smartwatches.
 
+### ![code cipher icon](/images/projects/code_cipher/icon.png) [Code Cipher](/projects/code_cipher)
+A daily code-breaking puzzle for Wear OS smartwatches, with a companion phone app.
+
 ### ![yolo icon](/images/projects/yolo.png) Realtime Multi Object Detector
 A Java app which processes a 800x600 image in 8ms using a Quadro P5000 GPU. The app is developed using DeepLearning4J with transfer learning on pre-trained Tiny-YOLO v2. A custom dataset has been prepared for the system.
 
