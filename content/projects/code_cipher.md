@@ -10,6 +10,8 @@ Code Cipher is a daily code-breaking puzzle for Wear OS smartwatches, with a com
 
 On the watch you turn the crown or swipe to choose symbols, with haptic feedback, a tile, complications and a daily reminder. The phone app plays the same puzzles and keeps both devices in sync. There are no ads, no accounts and no internet access.
 
+[🔗 Google Play](https://play.google.com/store/apps/details?id=com.mbt925.codecipher)
+
 ---
 
 ### Privacy Policy
@@ -19,6 +21,16 @@ The app asks for these permissions only: notifications (for the optional daily r
 
 To delete everything, clear the app's storage in Android settings or uninstall the app.
 
-Contact: [mbt925@gmail.com](mailto:mbt925@gmail.com)
+---
 
-Last updated: November 27, 2026
+### Screenshots
+
+{{< image src="/images/projects/code_cipher/watch-home.png" >}}
+{{< image src="/images/projects/code_cipher/watch-home-missions.png" >}}
+{{< image src="/images/projects/code_cipher/watch-game.png" >}}
+{{< image src="/images/projects/code_cipher/watch-result.png" >}}
+{{< image src="/images/projects/code_cipher/phone-today.png" >}}
+{{< image src="/images/projects/code_cipher/phone-game.png" >}}
+{{< image src="/images/projects/code_cipher/phone-stats.png" >}}
+{{< image src="/images/projects/code_cipher/phone-case-files.png" >}}
+{{< image src="/images/projects/code_cipher/phone-guide.png" >}}
