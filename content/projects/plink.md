@@ -6,7 +6,7 @@ draft: false
 
 ![icon](/images/projects/plink/icon.png)
 
-Plink is a ball sort puzzle for Android phones and Wear OS watches. Pour balls between tubes until every tube holds a single colour. There are 1000 levels, stars for finishing in few moves, coins to spend on hints and extra tubes, and dozens of ball and background themes to unlock. Play on the phone, or take the first levels with you on your watch; both stay in sync.
+Plink is a ball sort puzzle for Android phones and Wear OS watches. Pour balls between tubes until every tube holds a single color. There are 1000 levels, stars for finishing in few moves, coins to spend on hints and extra tubes, and dozens of ball and background themes to unlock. Play on the phone, or take the first levels with you on your watch; both stay in sync.
 
 ---
 
@@ -15,7 +15,7 @@ Plink is a ball sort puzzle for Android phones and Wear OS watches. Pour balls b
 
 By installing or playing Plink you agree to these terms.
 
-- **Licence.** Plink is provided for your personal, non-commercial entertainment. You may not copy, resell, reverse engineer or redistribute the app, except as the law allows.
+- **License.** Plink is provided for your personal, non-commercial entertainment. You may not copy, resell, reverse engineer or redistribute the app, except as the law allows.
 - **Coins and themes.** Coins and unlocked themes are virtual items with no cash value. They exist only inside the app, cannot be exchanged for money, and are stored on your device. Clearing the app's storage or uninstalling removes them.
 - **Ads.** The phone app may show optional rewarded video ads. Watching one is always your choice and earns coins. Ads are provided by Google AdMob.
 - **Plink Plus.** Plink Plus is an optional one-time purchase made through Google Play. It unlocks every theme in the coin shop and the Plus-only themes, gives a one-time gift of coins and doubles the coins from videos. Some Plus themes are seasonal: they are free for everyone during their occasion (for example Halloween or the winter holidays) and need Plink Plus the rest of the year. What Plus includes, the themes on offer, their season dates and the price may change over time; anything you have already bought stays unlocked. Plus is tied to your Google account and can be restored on a new device with *Restore purchase*. Payments and refunds are handled by Google Play under its own terms.
