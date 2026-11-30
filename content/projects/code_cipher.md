@@ -6,7 +6,7 @@ draft: false
 
 ![icon](/images/projects/code_cipher/icon.png)
 
-Code Cipher is a daily code-breaking puzzle for Wear OS smartwatches, with a companion phone app. Every day brings three fresh puzzles: a secret code of colored symbols is hidden, and you deduce it from the feedback after each guess. Fewer guesses earn up to three stars, and your results build streaks, ranks from Initiate to Grandmaster, and badges.
+Code Cipher is a daily code-breaking puzzle game for Wear OS smartwatches, with a companion phone app. Every day brings three fresh puzzles: a secret code of colored symbols is hidden, and you deduce it from the feedback after each guess. Fewer guesses earn up to three stars, and your results build streaks, ranks from Initiate to Grandmaster, and badges.
 
 On the watch you turn the crown or swipe to choose symbols, with haptic feedback, a tile, complications and a daily reminder. The phone app plays the same puzzles and keeps both devices in sync. There are no ads, no accounts and no internet access.
 
