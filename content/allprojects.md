@@ -39,6 +39,9 @@ A daily code-breaking puzzle game for Wear OS smartwatches, with a companion pho
 ### ![plink icon](/images/projects/plink/icon.png) [Plink](/projects/plink)
 A ball sort puzzle with 1000 levels for Android phones and Wear OS watches.
 
+### ![rollo roll icon](/images/projects/rollo_roll/icon.png) [Rollo Roll](/projects/rollo_roll)
+A tilt maze game with 1000 levels for Android phones and Wear OS watches.
+
 ### ![yolo icon](/images/projects/yolo.png) Realtime Multi Object Detector
 A Java app which processes a 800x600 image in 8ms using a Quadro P5000 GPU. The app is developed using DeepLearning4J with transfer learning on pre-trained Tiny-YOLO v2. A custom dataset has been prepared for the system.
 
