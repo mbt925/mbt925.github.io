@@ -1,0 +1,38 @@
+---
+title: "Twin Pulse"
+date: 2026-12-05T12:00:00+01:00
+draft: false
+---
+
+![icon](/images/projects/twin_pulse/icon.png)
+
+Twin Pulse is a co-op safe-cracking puzzle game for an Android phone and a Wear OS watch. Your watch feels the clues and your phone shows the puzzle, so you only crack each safe by working both together: turn the dial to the click, count the buzzes to cut the right wire, follow the pulse, hunt for treasure with a buzzing compass and more. There are ten different skills, 3000 safes in ten worlds plus a bonus world, a new Daily Heist every day, and 70 trophies. It is available in 11 languages. There are no ads, no purchases and no accounts.
+
+---
+
+### Privacy Policy
+*Last updated: 5 December 2026*
+
+Twin Pulse doesn't collect, share or sell any user data. It has no ads, no analytics and no accounts, and the app itself has no internet permission. Your progress, stars, trophies and settings are saved only on your own device.
+
+If you use both the phone and the watch app, they exchange the puzzle state directly between your paired devices through Google's Wearable Data Layer; that data is never sent to the developer or anyone else.
+
+If you are signed in to Google Play Games on your phone, the game tells Google Play which trophies you unlocked. This is handled by Google Play services under Google's privacy policy, not by this app.
+
+The app asks for the vibrate permission for haptic clues, and, only if you turn on the optional daily reminder, for permission to show notifications and to restart that reminder after the phone reboots. It does not request internet, location, contacts, camera, microphone or storage access. The app is not directed at children and collects no data from anyone.
+
+To delete everything, clear the app's storage in Android settings or uninstall the app.
+
+---
+
+### Screenshots
+
+{{< image src="/images/projects/twin_pulse/phone-home.jpg" >}}
+{{< image src="/images/projects/twin_pulse/phone-safe-dial.jpg" >}}
+{{< image src="/images/projects/twin_pulse/phone-treasure-hunt.jpg" >}}
+{{< image src="/images/projects/twin_pulse/phone-pressure-plates.jpg" >}}
+{{< image src="/images/projects/twin_pulse/phone-daily.jpg" >}}
+{{< image src="/images/projects/twin_pulse/phone-trophies.jpg" >}}
+{{< image src="/images/projects/twin_pulse/watch-home.jpg" >}}
+{{< image src="/images/projects/twin_pulse/watch-safe-dial.jpg" >}}
+{{< image src="/images/projects/twin_pulse/watch-wire-cut.jpg" >}}
