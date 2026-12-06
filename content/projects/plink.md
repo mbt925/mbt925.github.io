@@ -8,6 +8,8 @@ draft: false
 
 Plink is a ball sort puzzle for Android phones and Wear OS watches. Pour balls between tubes until every tube holds a single color. There are 1000 levels, stars for finishing in few moves, coins to spend on hints and extra tubes, and dozens of ball and background themes to unlock. Play on the phone, or take the first levels with you on your watch; both stay in sync.
 
+[🔗 Google Play](https://play.google.com/store/apps/details?id=com.mbt925.plink)
+
 ---
 
 ### Terms of Use

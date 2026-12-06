@@ -8,6 +8,8 @@ draft: false
 
 Rollo Roll is a tilt maze game for Android phones and Wear OS watches. Tilt your device to roll the marble through the maze to the exit, dodging holes and traps, collecting keys to open gates, and avoiding moving blockers. There are 1000 levels, up to three stars on each, a daily maze, and backgrounds, walls and marbles to unlock as you progress. You can tilt the device or drag with a finger. The watch app runs on its own, and your progress and themes stay in sync with the phone. There are no ads, no purchases and no accounts.
 
+[🔗 Google Play](https://play.google.com/store/apps/details?id=com.mbt925.rolloroll)
+
 ---
 
 ### Privacy Policy
