@@ -8,6 +8,8 @@ draft: false
 
 Twin Pulse is a co-op safe-cracking puzzle game for an Android phone and a Wear OS watch. Your watch feels the clues and your phone shows the puzzle, so you only crack each safe by working both together: turn the dial to the click, count the buzzes to cut the right wire, follow the pulse, hunt for treasure with a buzzing compass and more. There are ten different skills, 3000 safes in ten worlds plus a bonus world, a new Daily Heist every day, and 70 trophies. It is available in 11 languages. There are no ads, no purchases and no accounts.
 
+[🔗 Google Play](https://play.google.com/store/apps/details?id=com.mbt925.twinpulse)
+
 ---
 
 ### Privacy Policy
