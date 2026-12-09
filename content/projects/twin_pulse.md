@@ -29,6 +29,14 @@ To delete everything, clear the app's storage in Android settings or uninstall t
 
 ### Screenshots
 
+<style>
+/* thumbnails side by side (click one to open it full size) */
+.content p:has(> a.lightgallery) { text-align: center; }
+.content a.lightgallery { display: inline-block; margin: 4px; }
+.content a.lightgallery img { height: 440px; width: auto; max-width: none; border-radius: 14px; }
+.content a.lightgallery img[data-src*="/watch-"] { height: 230px; border-radius: 50%; }
+</style>
+
 {{< image src="/images/projects/twin_pulse/phone-home.jpg" >}}
 {{< image src="/images/projects/twin_pulse/phone-worlds.jpg" >}}
 {{< image src="/images/projects/twin_pulse/phone-shop.jpg" >}}
