@@ -48,6 +48,9 @@ A co-op safe-cracking puzzle game with twenty skills, 1000 safes and collectable
 ### ![sofa club icon](/images/projects/sofa_club/icon.png) [Sofa Club](/projects/sofa_club)
 Fourteen games to play together on one phone: partner games, party games and head-to-head classics, with free levels, a daily challenge and no ads.
 
+### ![little orchard icon](/images/projects/little_orchard/icon.png) [Little Orchard](/projects/little_orchard)
+A Wear OS watch face where a fig, cherry, lemon or other fruit plant lives a whole year every day.
+
 ### ![yolo icon](/images/projects/yolo.png) Realtime Multi Object Detector
 A Java app which processes a 800x600 image in 8ms using a Quadro P5000 GPU. The app is developed using DeepLearning4J with transfer learning on pre-trained Tiny-YOLO v2. A custom dataset has been prepared for the system.
 
