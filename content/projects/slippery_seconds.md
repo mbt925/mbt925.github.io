@@ -6,7 +6,7 @@ draft: false
 
 ![icon](/images/projects/slippery_seconds/icon.png)
 
-Slippery Seconds is an animated watch face for Wear OS where the second hand is a bridge that its passengers can't stay on. As it tips, they slide, bump into each other, tumble off and find their own way back up, every 30 seconds, while the hour and minute hands tell the time. Pick one of ten themes, each with its own story: penguins, jelly, cats, monkeys, builders, chicks, space, hedgehogs, sloths and ducklings. You can add a digital time, and the always-on screen is a simple two-hand clock. There are no ads and no permissions. It works on Wear OS 6 and newer.
+Slippery Seconds is an animated watch face for Wear OS where the second hand is a bridge that its passengers can't stay on. As it tips, they slide, bump into each other, tumble off and find their own way back up, every 30 seconds, while the hour and minute hands tell the time. Pick one of ten themes, each with its own story: penguins, jelly, cats, monkeys, builders, chicks, space, hedgehogs, sloths and ducklings. You can add a digital time, and on the always-on screen your theme's first character sleeps above the dimmed hands. There are no ads and no permissions. It works on Wear OS 6 and newer.
 
 [🔗 Google Play](https://play.google.com/store/apps/details?id=com.mbt925.wear.watchfaces.game.critters)
 
